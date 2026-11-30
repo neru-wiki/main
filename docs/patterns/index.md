@@ -5,27 +5,41 @@ pageClass: base
 
 # Проекты
 
-**Здесь** расположен список всех проектов типовых зданий города Нерюнгри.  
+**Здесь** будет список всех проектов типовых зданий города Нерюнгри.
+Все проекты, по которым было построено больше 2 зданий, получают свои коды.
 
-**❗ Идентификация проектов полностью была создана администратором сайта ради удобства.**
+**❗ Идентификация проектов полностью была создана администратором Neru Wiki ради удобства.**
 
 ### **2 этажа**
 <div class="buildings-grid">
-  <a href="/main/patterns/2A" class="wide">2A</a>
-  <a href="/main/patterns/2B" class="wide">2B</a>
-  <a href="/main/patterns/2C" class="wide">2C</a>
-  <a href="/main/patterns/2E" class="wide">2E</a>
+  <a href="/main/patterns/2A">2A</a>
+  <a href="/main/patterns/2B">2B</a>
+  <a href="/main/patterns/2C">2C</a>
+  <a href="/main/patterns/2E">2E</a>
 </div>
 
 ### **3 этажа**
 <div class="buildings-grid">
-  <a href="/main/patterns/3Y" class="wide">3Y</a>
+  <a href="/main/patterns/3Y">3Y</a>
 </div>
 
 ### **4-5 этажей**
 <div class="buildings-grid">
-  <a href="/main/patterns/4A" class="wide">4A</a>
+  <a href="/main/patterns/4A">4A</a>
+</div>
+
+### **5 этажей**
+<div class="buildings-grid">
+  <a href="/main/patterns/5E">5E</a>
+  <a href="/main/patterns/5H">5H</a>
+</div>
+
+### **9-10 этажей**
+<div class="buildings-grid">
+  <a href="/main/patterns/9A">9A</a>
+  <a href="/main/patterns/9D">9D</a>
+  <a href="/main/patterns/9H">9H</a>
 </div>
 
 ---
-##### Последнее обновление: <br>9 ноября 2026.
+##### Последнее обновление: <br>1 декабря 2026.
