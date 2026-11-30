@@ -25,6 +25,21 @@ pageClass: base
   <a href="/main/01/540" class="wide">Чурапчинская 54</a>
 </div>
 
+### **Торговля и Общепит**
+<div class="buildings-grid">
+  <a href="/main/01/420" class="wide">ТД "Север"</a>
+</div>
+
+### **Спорт и Медицина**
+<div class="buildings-grid">
+  <a href="/main/01/330" class="wide">ГК СОК "Шахтёр"</a>
+  <a href="/main/01/33A" class="wide">Каток</a>
+  <a href="/main/01/33B" class="wide">Бассейн</a>
+  <a href="/main/01/33C" class="wide">Сауна</a>
+  <a href="/main/01/33D" class="wide">Горняк</a>
+  <a href="/main/01/33E" class="wide">Интернат РСДЮФШ</a>
+</div>
+
 ## **Описание**
 В МКЗ входят:
 Улица Чурапчинская от №33.
