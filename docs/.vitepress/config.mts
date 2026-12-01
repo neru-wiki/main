@@ -1,4 +1,5 @@
 export default {
+  logo: '/public/favicon.svg',
   title: "Neru Wiki",
   description: "Википедия города Нерюнгри",
   lang: 'ru-RU',
