@@ -1,5 +1,4 @@
 export default {
-  logo: 'favicon.svg',
   title: "Neru Wiki",
   description: "Википедия города Нерюнгри",
   lang: 'ru-RU',
@@ -24,7 +23,7 @@ export default {
       { text: 'Улицы', link: '/streets/' },
       { text: 'Кварталы', link: '/sections/' },
       { text: 'Проекты', link: '/patterns/' },
-      { text: 'Источники', link: '/sources' },
+      { text: 'Фотографии', link: '/sources' },
       { text: 'Автор', link: '/admin' },
     ],
     search: {
