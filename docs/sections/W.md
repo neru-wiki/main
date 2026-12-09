@@ -28,6 +28,7 @@ pageClass: base
 ### **Торговля и Общепит**
 <div class="buildings-grid">
   <a href="/main/01/420" class="wide">ТД "Север"</a>
+  <a href="/main/01/541" class="wide">Магазин "Байкал"</a>
 </div>
 
 ### **Спорт и Медицина**
@@ -61,4 +62,4 @@ pageClass: base
 [✏️ Редактировать эту статью на GitHub](https://github.com/neru-wiki/main/edit/main/docs/sections/W.md)
 
 ---
-##### Последнее обновление: <br>1 декабря 2026. <br>Автор: Neru Wiki.
+##### Последнее обновление: <br>10 декабря 2026. <br>Автор: Neru Wiki.
