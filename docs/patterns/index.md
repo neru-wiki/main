@@ -16,6 +16,8 @@ pageClass: base
   <a href="/main/patterns/2B">2B</a>
   <a href="/main/patterns/2C">2C</a>
   <a href="/main/patterns/2E">2E</a>
+  <a href="/main/patterns/2F">2F</a>
+  <a href="/main/patterns/2G">2G</a>
 </div>
 
 ### **3 этажа**
@@ -42,4 +44,4 @@ pageClass: base
 </div>
 
 ---
-##### Последнее обновление: <br>1 декабря 2026.
+##### Последнее обновление: <br>24 декабря 2026.
