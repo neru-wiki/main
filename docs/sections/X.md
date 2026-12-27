@@ -17,9 +17,21 @@ pageClass: base
   <a href="/main/02/211" class="wide">Южно-Якутская 21/1</a>
 </div>
 
+### **Торговля и Общепит**
+<div class="buildings-grid">
+  <a href="/main/02/120" class="wide">Ресторан "За100лье"</a>
+  <a href="/main/02/140" class="wide">Ресторан "Харбин"</a>
+</div>
+
 ### **Образование**
 <div class="buildings-grid">
   <a href="/main/02/080" class="wide">СКШИ</a>
+</div>
+
+### **Инстанции**
+<div class="buildings-grid">
+  <a href="/main/02/100" class="wide">Сл. Комитет</a>
+  <a href="/main/02/121" class="wide">Отдел ГАИ</a>
 </div>
 
 ### **Спорт и Медицина**
@@ -67,14 +79,19 @@ pageClass: base
   <a href="/main/02/051" class="wide">Южно-Якутская 5/1</a>
   <a href="/main/02/090" class="wide">Южно-Якутская 9</a>
   <a href="/main/02/091" class="wide">Южно-Якутская 9/1</a>
+  <a href="/main/02/110" class="wide">Южно-Якутская 11</a>
+  <a href="/main/02/130" class="wide">Южно-Якутская 13</a>
+  <a href="/main/02/131" class="wide">Южно-Якутская 13/1</a>
   <a href="/main/02/150" class="wide">Южно-Якутская 15</a>
   <a href="/main/02/151" class="wide">Южно-Якутская 15/1</a>
   <a href="/main/02/160" class="wide">Южно-Якутская 16</a>
   <a href="/main/02/161" class="wide">Южно-Якутская 16/1</a>
   <a href="/main/02/170" class="wide">Южно-Якутская 17</a>
   <a href="/main/02/180" class="wide">Южно-Якутская 18</a>
+  <a href="/main/02/181" class="wide">Южно-Якутская 18/1</a>
   <a href="/main/02/182" class="wide">Южно-Якутская 18/2</a>
   <a href="/main/02/183" class="wide">Южно-Якутская 18/3</a>
+  <a href="/main/02/184" class="wide">Южно-Якутская 18/4</a>
   <a href="/main/02/185" class="wide">Южно-Якутская 18/5</a>
   <a href="/main/02/190" class="wide">Южно-Якутская 19</a>
   <a href="/main/02/200" class="wide">Южно-Якутская 20</a>
@@ -101,7 +118,7 @@ pageClass: base
 Нечётная сторона Кравченко до №11/1;  
 Пионерная.  
 
-Южно-Якутская 25/1 может принадлежать как МДЗ-2, так и МДЗ-1.
+Южно-Якутская 25/1 может принадлежать как [МДЗ-2](/sections/Y), так и **МДЗ-1**.
 
 ## **Лор**
 В **МДЗ-1** был построен самый первый дом нового Нерюнгри. С 1975 до 1979 здесь шло массовое строительство деревяшек. 
@@ -125,4 +142,4 @@ pageClass: base
 [✏️ Редактировать эту статью на GitHub](https://github.com/neru-wiki/main/edit/main/docs/sections/X.md)
 
 ---
-##### Последнее обновление: <br>25 декабря 2026. <br>Автор: Neru Wiki.
+##### Последнее обновление: <br>28 декабря 2026. <br>Автор: Neru Wiki.
