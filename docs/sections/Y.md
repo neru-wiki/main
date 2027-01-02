@@ -11,7 +11,6 @@ pageClass: base
 ### **Жилые дома**
 <div class="buildings-grid">
   <a href="/main/01/013" class="wide">Чурапчинская 1/3</a>
-  <a href="/main/01/030" class="wide">Чурапчинская 3</a>
   <a href="/main/01/032" class="wide">Чурапчинская 3/2</a>
   <a href="/main/01/070" class="wide">Чурапчинская 7</a>
   <a href="/main/01/074" class="wide">Чурапчинская 7/4</a>
@@ -62,6 +61,7 @@ pageClass: base
   <a href="/main/01/011" class="wide">Чурапчинская 1/1</a>
   <a href="/main/01/012" class="wide">Чурапчинская 1/2</a>
   <a href="/main/01/020" class="wide">Чурапчинская 2</a>
+  <a href="/main/01/030" class="wide">Чурапчинская 3</a>
   <a href="/main/01/031" class="wide">Чурапчинская 3/1</a>
   <a href="/main/01/040" class="wide">Чурапчинская 4</a>
   <a href="/main/01/041" class="wide">Чурапчинская 4/1</a>
@@ -125,4 +125,4 @@ pageClass: base
 [✏️ Редактировать эту статью на GitHub](https://github.com/neru-wiki/main/edit/main/docs/sections/Y.md)
 
 ---
-##### Последнее обновление: <br>26 декабря 2026. <br>Автор: Neru Wiki.
+##### Последнее обновление: <br>3 января 2027. <br>Автор: Neru Wiki.
